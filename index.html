@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wazeer Ahmed Khan | Mechatronics Engineer</title>
+<meta name="description" content="Portfolio of Wazeer Ahmed Khan, mechatronics engineer: condition monitoring, robotics, control and machine learning projects.">
+<meta property="og:title" content="Wazeer Ahmed Khan | Mechatronics Engineer">
+<meta property="og:image" content="https://wazeerkhan238.github.io/assets/img/wazeer.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314213D'/%3E%3Cpath d='M3 22h5l3-14 4 18 3-10 2 6h9' fill='none' stroke='%2337C6B5' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14213D; --ink-2:#1D2F55; --paper:#FFFFFF; --mist:#F1F5F8;
+    --trace:#37C6B5; --peak:#F2B544; --muted:#56657A; --line:#DAE2EA;
+    --display:"Archivo",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:64px}
+  body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper)}
+  img{max-width:100%;display:block}
+  a{color:#0E6F84;text-underline-offset:3px}
+  a:focus-visible,.btn:focus-visible{outline:3px solid var(--peak);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+  h1,h2,h3{font-family:var(--display);font-stretch:112%;line-height:1.15;margin:0}
+  h2{font-size:clamp(28px,3.4vw,38px);font-weight:800;letter-spacing:-.5px;margin-bottom:28px}
+  h3{font-size:21px;font-weight:700}
+  p{margin:0 0 14px;max-width:68ch}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(20,33,61,.96);backdrop-filter:blur(6px);color:#fff}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:20px}
+  nav .mark{font-family:var(--display);font-stretch:125%;font-weight:800;color:#fff;text-decoration:none;font-size:17px;letter-spacing:.5px}
+  nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;overflow-x:auto}
+  nav ul a{color:#C9D3E3;text-decoration:none;font-size:15px;white-space:nowrap}
+  nav ul a:hover{color:#fff}
+
+  /* hero */
+  .hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:40px;position:relative;z-index:1}
+  .hero h1{font-size:clamp(44px,6.4vw,82px);font-stretch:118%;font-weight:800;letter-spacing:-1.5px;line-height:.98}
+  .hero .role{font-family:var(--display);font-stretch:108%;font-weight:500;font-size:clamp(18px,2vw,22px);color:var(--trace);margin:18px 0 22px}
+  .hero p{color:#D5DDEA;font-size:18px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .contact{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:18px;font-size:15px;color:#C9D3E3}
+  .contact a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(55,198,181,.6)}
+  .contact a:hover{border-bottom-color:var(--trace)}
+  .btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid rgba(255,255,255,.45);color:#fff}
+  .btn.primary{background:var(--trace);border-color:var(--trace);color:var(--ink)}
+  .btn:hover{border-color:#fff}
+  .btn.primary:hover{background:#5ED6C8;border-color:#5ED6C8}
+  .portrait{position:relative;justify-self:end;width:100%;max-width:330px}
+  .portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:18px;position:relative;z-index:1}
+  .portrait::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--trace);border-radius:18px;opacity:.7}
+  .spectrum{display:block;width:100%;height:150px;margin-top:8px}
+  .spectrum path{fill:none;stroke:var(--trace);stroke-width:1.6;stroke-linejoin:round}
+  .spectrum .axis{stroke:#3B4D74;stroke-width:1}
+  .spectrum text{fill:#8FA3C4;font-family:var(--body);font-size:13px}
+  .spectrum .bp{fill:var(--peak)}
+  .spectrum .draw{stroke-dasharray:3200;stroke-dashoffset:3200;animation:draw 2.6s cubic-bezier(.4,0,.2,1) .3s forwards}
+  .spectrum .lbl{opacity:0;animation:fade .6s ease 2.4s forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes fade{to{opacity:1}}
+  @media (prefers-reduced-motion:reduce){.spectrum .draw{animation:none;stroke-dashoffset:0}.spectrum .lbl{animation:none;opacity:1}html{scroll-behavior:auto}}
+
+  .facts{background:var(--ink-2);color:#fff}
+  .facts .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+  .facts .wrap>div{padding:22px 20px;border-left:1px solid #2F4370}
+  .facts .wrap>div:first-child{border-left:0;padding-left:0}
+  .facts b{display:block;font-family:var(--display);font-stretch:115%;font-size:28px;font-weight:800;color:var(--peak)}
+  .facts span{font-size:14px;color:#C2CCDD}
+
+  section{padding:88px 0 0}
+  .lead{color:var(--muted);margin-top:-14px;margin-bottom:34px}
+
+  /* experience timeline */
+  .timeline{border-left:2px solid var(--line);margin-left:6px;padding-left:30px}
+  .job{position:relative;margin-bottom:38px}
+  .job::before{content:"";position:absolute;left:-38px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--trace)}
+  .job .when{font-size:14px;color:var(--muted);margin:4px 0 10px}
+  .job ul{margin:0;padding-left:20px}
+  .job li{margin-bottom:6px;max-width:80ch}
+  .sites{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .sites span{font-size:13px;background:var(--mist);border:1px solid var(--line);border-radius:20px;padding:3px 12px;color:var(--ink-2)}
+
+  .edu{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start}
+  .edu-years{font-family:var(--display);font-stretch:115%;font-weight:800;font-size:26px;color:var(--ink);border-left:4px solid var(--trace);padding-left:14px;line-height:1.2;white-space:nowrap}
+  .edu .when{font-size:14px;color:var(--muted);margin:4px 0 12px}
+  .clients{margin-top:16px;border:1px solid var(--line);border-radius:10px;background:var(--mist);padding:6px 16px}
+  .clients div{display:grid;grid-template-columns:190px 1fr;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:15px;color:#3A475A}
+  .clients div:first-child{border-top:0}
+  .clients b{color:var(--ink);font-weight:600}
+  @media (max-width:600px){.clients div{grid-template-columns:1fr;gap:2px}}
+  /* projects */
+  .project{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:40px 0;border-top:1px solid var(--line)}
+  .project:first-of-type{border-top:0;padding-top:8px}
+  .project.flip figure{order:2}
+  .project figure{margin:0;background:var(--mist);border-radius:14px;padding:16px}
+  .project figure img{width:100%;max-height:340px;object-fit:contain;border-radius:6px}
+  .project .area{font-size:14px;font-weight:600;color:#0E6F84;margin-bottom:6px}
+  .project h3{font-size:26px;margin-bottom:12px}
+  .results{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:18px 0;padding:16px 18px;border-left:3px solid var(--peak);background:#FFFBF2}
+  .results b{font-family:var(--display);font-stretch:112%;font-size:19px;white-space:nowrap}
+  .results span{font-size:15px;color:#3A475A;align-self:center}
+  .stack{font-size:14px;color:var(--muted)}
+  .links{margin-top:14px;display:flex;gap:18px;font-weight:600;font-size:15px}
+
+  /* fyp */
+  .fyp{background:var(--mist);margin-top:88px;padding:80px 0}
+  .fyp section{padding:0}
+  .fyp-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .fyp ul{padding-left:20px;margin:0}
+  .fyp li{margin-bottom:8px}
+  .gallery{display:grid;grid-template-columns:1fr 1fr .9fr;grid-template-rows:250px 170px;gap:10px}
+  .gallery figure{margin:0;position:relative;border-radius:10px;overflow:hidden;background:#fff}
+  .gallery figure.cad{background:#C9CED6}
+  .gallery img{width:100%;height:100%;object-fit:cover}
+  .gallery .cad img{object-fit:contain}
+  .gallery .g-main{grid-column:1/3}
+  .gallery .g-tall{grid-column:3;grid-row:1/3}
+  .gallery figcaption{position:absolute;left:8px;bottom:8px;background:rgba(20,33,61,.82);color:#fff;font-size:12.5px;padding:3px 9px;border-radius:5px}
+  .badge{display:inline-block;margin-top:18px;padding:10px 14px;border-radius:10px;background:var(--ink);color:#fff;font-size:15px}
+  .badge b{color:var(--peak)}
+
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .cols h3{font-size:19px}
+  .cols .when{font-size:14px;color:var(--muted);margin:4px 0 10px}
+  .cols ul{padding-left:20px;margin:0 0 22px}
+  .cols li{margin-bottom:6px}
+  .courses p{color:#3A475A}
+  .course-proj{border-top:0;padding-top:0}
+  .certs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+  .cert{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+  .cert img{width:100%;aspect-ratio:792/612;object-fit:cover;border-bottom:1px solid var(--line)}
+  .cert span{display:block;padding:10px 12px;font-size:13.5px;color:var(--muted)}
+  .cert span b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:2px}
+  .cert:hover{border-color:var(--trace)}
+
+  footer{margin-top:96px;background:var(--ink);color:#8FA3C4;padding:22px 0;font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+  footer h2{color:#fff;font-size:28px;margin:0 0 6px}
+  footer a{color:var(--trace)}
+
+  @media (max-width:860px){
+    .hero .wrap,.project,.fyp-grid,.cols{grid-template-columns:1fr;gap:28px}
+    .portrait{justify-self:start;max-width:240px;order:-1}
+    .edu{grid-template-columns:1fr;gap:10px}
+    .gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 150px 300px}
+    .gallery .g-tall{grid-column:1/3;grid-row:3}
+    .project.flip figure{order:0}
+    .facts .wrap{grid-template-columns:1fr}
+    .facts .wrap>div{border-left:0;padding-left:0;border-top:1px solid #2F4370}
+    .facts .wrap>div:first-child{border-top:0}
+    nav ul{gap:16px}
+    .spectrum{height:100px}
+    .spectrum.labels{display:none}
+  }
+  @media (max-width:520px){ nav ul li:nth-child(n+4){display:none} body{font-size:16px} }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main"><div class="wrap">
+  <a class="mark" href="#top">WAK</a>
+  <ul>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#fyp">Robotic arm</a></li>
+    <li><a href="#courses">Courses</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Wazeer<br>Ahmed Khan</h1>
+      <div class="role">Mechatronics engineer working on condition monitoring, robotics and control</div>
+      <p>I work as a condition monitoring engineer in Pakistan, measuring and diagnosing vibration on pumps, motors, fans, compressors and turbines at industrial sites. Outside work I build projects in control, state estimation and machine learning for machines. I'm open to opportunities where I can contribute my engineering skills and keep learning.</p>
+      <div class="actions">
+        <a class="btn primary" href="assets/Wazeer_Ahmed_Khan_CV.pdf">Download CV</a>
+        <a class="btn" href="https://github.com/wazeerkhan238">GitHub</a>
+      </div>
+      <div class="contact" id="contact">
+        <a href="mailto:wazeerkhan238@gmail.com">wazeerkhan238@gmail.com</a>
+        <a href="tel:+923049500300">+92 304 9500300</a>
+        <span>Sukkur, Pakistan</span>
+      </div>
+    </div>
+    <div class="portrait"><img src="assets/img/wazeer.jpg" alt="Portrait of Wazeer Ahmed Khan" width="640" height="822"></div>
+  </div>
+  <svg class="spectrum" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true">
+    <line class="axis" x1="0" y1="126" x2="1200" y2="126"/>
+    <path class="draw" d="M0.0,116.9 L2.0,120.6 L4.0,121.9 L6.0,120.8 L8.0,119.6 L10.0,122.0 L12.0,122.0 L14.0,116.7 L16.0,118.9 L18.0,120.2 L20.0,120.1 L22.0,121.5 L24.0,120.5 L26.0,121.2 L28.0,121.3 L30.1,117.6 L32.1,120.3 L34.1,121.6 L36.1,121.2 L38.1,117.4 L40.1,117.0 L42.1,121.5 L44.1,120.8 L46.1,115.9 L48.1,121.9 L50.1,117.6 L52.1,120.8 L54.1,115.1 L56.1,118.9 L58.1,120.8 L60.1,119.8 L62.1,118.8 L64.1,117.0 L66.1,120.4 L68.1,115.8 L70.1,120.0 L72.1,118.4 L74.1,117.6 L76.1,116.7 L78.1,121.0 L80.1,119.5 L82.1,121.5 L84.1,120.3 L86.1,119.7 L88.1,116.9 L90.2,116.6 L92.2,120.9 L94.2,115.3 L96.2,121.2 L98.2,120.4 L100.2,116.3 L102.2,121.3 L104.2,121.7 L106.2,121.2 L108.2,121.6 L110.2,121.1 L112.2,117.7 L114.2,120.5 L116.2,121.7 L118.2,118.4 L120.2,120.9 L122.2,116.3 L124.2,121.7 L126.2,116.9 L128.2,120.8 L130.2,119.3 L132.2,118.4 L134.2,118.8 L136.2,121.0 L138.2,118.0 L140.2,115.1 L142.2,111.3 L144.2,92.5 L146.2,55.1 L148.2,20.2 L150.3,11.6 L152.3,31.2 L154.3,66.5 L156.3,98.5 L158.3,109.5 L160.3,118.4 L162.3,119.1 L164.3,120.7 L166.3,119.2 L168.3,121.4 L170.3,120.2 L172.3,121.1 L174.3,118.1 L176.3,117.4 L178.3,120.0 L180.3,120.4 L182.3,120.0 L184.3,122.0 L186.3,121.8 L188.3,120.0 L190.3,121.8 L192.3,115.2 L194.3,119.4 L196.3,121.0 L198.3,120.6 L200.3,119.4 L202.3,120.9 L204.3,120.8 L206.3,117.7 L208.3,120.5 L210.4,120.3 L212.4,117.7 L214.4,121.5 L216.4,116.8 L218.4,120.6 L220.4,121.1 L222.4,121.1 L224.4,118.8 L226.4,120.3 L228.4,118.3 L230.4,121.5 L232.4,121.9 L234.4,120.7 L236.4,120.1 L238.4,116.8 L240.4,120.8 L242.4,119.5 L244.4,120.1 L246.4,121.6 L248.4,121.8 L250.4,119.7 L252.4,120.5 L254.4,120.9 L256.4,119.1 L258.4,121.1 L260.4,120.1 L262.4,120.9 L264.4,120.4 L266.4,121.4 L268.4,118.8 L270.5,116.5 L272.5,121.7 L274.5,118.0 L276.5,116.1 L278.5,120.9 L280.5,119.9 L282.5,120.5 L284.5,120.4 L286.5,118.6 L288.5,118.0 L290.5,118.8 L292.5,114.7 L294.5,101.1 L296.5,83.2 L298.5,60.7 L300.5,60.6 L302.5,68.4 L304.5,93.9 L306.5,108.5 L308.5,115.3 L310.5,116.1 L312.5,117.2 L314.5,119.7 L316.5,118.4 L318.5,119.1 L320.5,119.2 L322.5,120.8 L324.5,116.4 L326.5,117.5 L328.5,120.6 L330.6,118.7 L332.6,119.9 L334.6,120.3 L336.6,118.8 L338.6,119.6 L340.6,119.5 L342.6,121.4 L344.6,121.7 L346.6,119.1 L348.6,119.2 L350.6,121.6 L352.6,119.1 L354.6,120.3 L356.6,118.0 L358.6,120.0 L360.6,120.6 L362.6,120.8 L364.6,121.1 L366.6,118.3 L368.6,121.7 L370.6,116.4 L372.6,117.9 L374.6,119.8 L376.6,121.2 L378.6,118.6 L380.6,121.2 L382.6,119.8 L384.6,118.8 L386.6,119.6 L388.6,115.8 L390.7,115.8 L392.7,116.3 L394.7,120.1 L396.7,119.2 L398.7,121.6 L400.7,116.9 L402.7,119.0 L404.7,117.7 L406.7,118.0 L408.7,120.9 L410.7,119.6 L412.7,121.1 L414.7,119.6 L416.7,120.7 L418.7,121.5 L420.7,118.6 L422.7,121.0 L424.7,120.2 L426.7,121.1 L428.7,120.6 L430.7,120.3 L432.7,120.2 L434.7,121.9 L436.7,121.4 L438.7,120.0 L440.7,120.4 L442.7,112.7 L444.7,110.1 L446.7,99.1 L448.7,86.9 L450.8,88.7 L452.8,94.9 L454.8,106.0 L456.8,116.4 L458.8,118.3 L460.8,121.3 L462.8,120.4 L464.8,119.1 L466.8,121.7 L468.8,120.8 L470.8,118.5 L472.8,118.6 L474.8,121.0 L476.8,120.4 L478.8,121.1 L480.8,121.6 L482.8,116.3 L484.8,118.2 L486.8,121.9 L488.8,119.8 L490.8,118.5 L492.8,118.1 L494.8,120.2 L496.8,121.7 L498.8,117.8 L500.8,121.5 L502.8,121.3 L504.8,121.4 L506.8,120.7 L508.8,121.8 L510.9,119.1 L512.9,120.6 L514.9,119.0 L516.9,121.9 L518.9,120.1 L520.9,118.3 L522.9,119.6 L524.9,116.7 L526.9,120.9 L528.9,117.6 L530.9,121.8 L532.9,120.5 L534.9,121.1 L536.9,120.5 L538.9,120.1 L540.9,122.0 L542.9,117.8 L544.9,120.5 L546.9,119.8 L548.9,120.2 L550.9,119.2 L552.9,120.3 L554.9,120.7 L556.9,115.1 L558.9,119.3 L560.9,120.2 L562.9,115.6 L564.9,116.7 L566.9,121.3 L568.9,119.7 L571.0,121.7 L573.0,120.6 L575.0,118.7 L577.0,118.0 L579.0,119.3 L581.0,120.5 L583.0,121.9 L585.0,118.2 L587.0,119.1 L589.0,120.6 L591.0,118.2 L593.0,114.0 L595.0,115.4 L597.0,104.4 L599.0,102.9 L601.0,103.7 L603.0,108.9 L605.0,110.6 L607.0,118.7 L609.0,118.5 L611.0,121.4 L613.0,121.8 L615.0,117.8 L617.0,118.3 L619.0,117.5 L621.0,120.0 L623.0,118.4 L625.0,118.0 L627.0,121.1 L629.0,119.4 L631.1,120.2 L633.1,113.4 L635.1,120.2 L637.1,119.7 L639.1,121.1 L641.1,120.1 L643.1,121.3 L645.1,119.3 L647.1,118.5 L649.1,120.2 L651.1,121.8 L653.1,117.1 L655.1,118.5 L657.1,119.7 L659.1,121.3 L661.1,121.2 L663.1,121.3 L665.1,119.9 L667.1,118.0 L669.1,121.0 L671.1,117.7 L673.1,120.8 L675.1,117.7 L677.1,121.7 L679.1,121.6 L681.1,116.7 L683.1,118.8 L685.1,117.8 L687.1,120.1 L689.1,118.6 L691.2,120.2 L693.2,120.7 L695.2,119.7 L697.2,117.0 L699.2,119.8 L701.2,114.1 L703.2,116.1 L705.2,121.4 L707.2,115.1 L709.2,121.8 L711.2,121.8 L713.2,115.1 L715.2,121.8 L717.2,121.4 L719.2,119.6 L721.2,120.1 L723.2,119.0 L725.2,120.5 L727.2,121.3 L729.2,120.0 L731.2,119.6 L733.2,121.8 L735.2,120.4 L737.2,120.3 L739.2,115.3 L741.2,119.8 L743.2,115.6 L745.2,117.6 L747.2,109.3 L749.2,112.2 L751.3,109.0 L753.3,111.1 L755.3,115.2 L757.3,120.7 L759.3,120.1 L761.3,119.2 L763.3,121.8 L765.3,121.1 L767.3,119.2 L769.3,112.8 L771.3,117.4 L773.3,121.8 L775.3,121.5 L777.3,120.8 L779.3,121.6 L781.3,121.5 L783.3,119.6 L785.3,119.3 L787.3,121.1 L789.3,117.2 L791.3,119.1 L793.3,121.9 L795.3,120.5 L797.3,117.4 L799.3,118.8 L801.3,121.8 L803.3,119.6 L805.3,117.7 L807.3,120.7 L809.3,121.6 L811.4,117.1 L813.4,118.0 L815.4,119.9 L817.4,120.0 L819.4,120.7 L821.4,119.0 L823.4,118.1 L825.4,119.5 L827.4,117.4 L829.4,121.6 L831.4,119.5 L833.4,120.9 L835.4,120.2 L837.4,120.5 L839.4,113.7 L841.4,120.0 L843.4,117.8 L845.4,121.1 L847.4,119.8 L849.4,118.7 L851.4,120.9 L853.4,117.6 L855.4,122.0 L857.4,120.0 L859.4,120.9 L861.4,119.8 L863.4,119.3 L865.4,121.7 L867.4,120.4 L869.4,120.6 L871.5,119.6 L873.5,120.3 L875.5,121.0 L877.5,121.1 L879.5,120.8 L881.5,120.7 L883.5,119.6 L885.5,115.5 L887.5,119.5 L889.5,120.4 L891.5,120.9 L893.5,119.6 L895.5,120.7 L897.5,118.8 L899.5,113.6 L901.5,120.2 L903.5,119.0 L905.5,121.7 L907.5,119.8 L909.5,120.1 L911.5,120.0 L913.5,116.3 L915.5,113.5 L917.5,121.0 L919.5,120.7 L921.5,120.5 L923.5,116.1 L925.5,106.2 L927.5,98.7 L929.5,94.0 L931.6,95.2 L933.6,106.0 L935.6,111.9 L937.6,119.1 L939.6,120.6 L941.6,120.2 L943.6,121.6 L945.6,120.1 L947.6,121.4 L949.6,118.5 L951.6,119.5 L953.6,118.5 L955.6,118.5 L957.6,120.7 L959.6,119.0 L961.6,118.8 L963.6,119.3 L965.6,121.3 L967.6,119.0 L969.6,120.7 L971.6,120.1 L973.6,120.3 L975.6,121.6 L977.6,121.0 L979.6,121.5 L981.6,120.2 L983.6,119.7 L985.6,118.9 L987.6,120.5 L989.6,117.7 L991.7,119.8 L993.7,118.6 L995.7,121.5 L997.7,118.1 L999.7,121.0 L1001.7,116.6 L1003.7,113.5 L1005.7,113.9 L1007.7,109.8 L1009.7,105.5 L1011.7,108.0 L1013.7,110.0 L1015.7,117.3 L1017.7,116.8 L1019.7,121.1 L1021.7,119.3 L1023.7,116.7 L1025.7,118.2 L1027.7,116.5 L1029.7,117.2 L1031.7,121.3 L1033.7,118.9 L1035.7,118.1 L1037.7,118.8 L1039.7,121.0 L1041.7,118.2 L1043.7,117.0 L1045.7,119.8 L1047.7,119.7 L1049.7,121.1 L1051.8,117.6 L1053.8,118.0 L1055.8,120.5 L1057.8,121.2 L1059.8,121.6 L1061.8,120.4 L1063.8,121.2 L1065.8,119.2 L1067.8,118.2 L1069.8,121.5 L1071.8,118.4 L1073.8,117.9 L1075.8,121.9 L1077.8,118.9 L1079.8,120.9 L1081.8,119.9 L1083.8,119.7 L1085.8,114.7 L1087.8,110.2 L1089.8,107.4 L1091.8,113.1 L1093.8,116.5 L1095.8,119.2 L1097.8,119.9 L1099.8,121.3 L1101.8,119.6 L1103.8,119.3 L1105.8,121.8 L1107.8,119.5 L1109.8,118.6 L1111.9,120.2 L1113.9,120.3 L1115.9,116.2 L1117.9,118.6 L1119.9,121.1 L1121.9,118.8 L1123.9,120.0 L1125.9,121.4 L1127.9,117.8 L1129.9,114.5 L1131.9,120.6 L1133.9,119.3 L1135.9,120.0 L1137.9,119.2 L1139.9,120.2 L1141.9,121.0 L1143.9,119.8 L1145.9,121.8 L1147.9,118.1 L1149.9,119.8 L1151.9,120.4 L1153.9,120.0 L1155.9,118.2 L1157.9,121.6 L1159.9,119.9 L1161.9,121.6 L1163.9,120.5 L1165.9,116.3 L1167.9,119.3 L1169.9,118.2 L1172.0,121.1 L1174.0,120.3 L1176.0,118.5 L1178.0,117.0 L1180.0,120.3 L1182.0,121.9 L1184.0,118.8 L1186.0,120.9 L1188.0,119.7 L1190.0,119.9 L1192.0,119.1 L1194.0,120.3 L1196.0,121.0 L1198.0,116.3 L1200.0,121.2"/>
+  </svg>
+  <svg class="spectrum labels" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true" style="height:30px;margin-top:-6px">
+    <g class="lbl"><text x="150" y="16" text-anchor="middle">1&#215;</text><text x="300" y="16" text-anchor="middle">2&#215;</text><text x="450" y="16" text-anchor="middle">3&#215;</text><text class="bp" x="930" y="16" text-anchor="middle">BPFO</text></g>
+  </svg>
+</header>
+
+<div class="facts"><div class="wrap">
+  <div><b>16</b><span>industrial sites surveyed</span></div>
+  <div><b>4</b><span>open-source engineering projects</span></div>
+  <div><b>NGIRI</b><span>Government of Pakistan grant, <span style="white-space:nowrap">NGIRI-2024-25295</span></span></div>
+</div></div>
+
+<main>
+<div class="wrap">
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="edu">
+    <div class="edu-years">2021 &ndash; 2025</div>
+    <div>
+      <h3>Bachelor of Engineering in Mechatronics</h3>
+      <div class="when">Mehran University of Engineering and Technology (MUET), Jamshoro, Pakistan</div>
+      <p>Core courses: Control Systems, Robotics, Industrial Automation, Mechanical Vibrations, Machine Intelligence, Instrumentation and Measurement, Microcontroller and Embedded Systems, Digital Signal and Image Processing.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="timeline">
+    <div class="job">
+      <h3>Condition Monitoring Engineer, IMMUSCO Oil-Field Equipment</h3>
+      <div class="when">Pakistan, February 2025 to present</div>
+      <ul>
+        <li>Vibration surveys and infrared thermography of rotating machinery at 16 industrial sites in oil and gas, refining, power generation, cement and manufacturing</li>
+        <li>Fault diagnosis from spectra, time waveforms, PeakVue and shaft orbits (unbalance, misalignment, looseness, bearing, belt, electrical and critical-speed problems), graded to ISO 10816-3 and ISO 7919-3</li>
+        <li>Field balancing and diagnostic reports with maintenance recommendations for plant teams</li>
+      </ul>
+      <div class="clients">
+        <div><b>Oil and gas</b>PPL Gambat South, OGDCL Qadirpur, Mari Petroleum</div>
+        <div><b>Refining and chemicals</b>Pakistan Refinery, Engro Polymer &amp; Chemicals</div>
+        <div><b>Power generation</b>Engro Thar Coal Powergen, HUBCO Thar Coal Power, K-Electric BQPS-I, Lucky Cement Power Plant, Foundation Power Daharki</div>
+        <div><b>Cement</b>Dewan Cement</div>
+        <div><b>Manufacturing</b>Lucky Motor Corporation (KIA), Pakistan Cables, Novatex, Tri-Pack Films, Macpac Packaging</div>
+      </div>
+      <div class="links" style="margin-top:14px"><a href="assets/reports/IMMUSCO_Condition_Monitoring_Report.pdf">Read condition monitoring report</a></div>
+    </div>
+    <div class="job">
+      <h3>Cathodic Protection Intern, Sui Southern Gas Company (SSGC)</h3>
+      <div class="when">Hyderabad, June to July 2023</div>
+      <ul><li>Pipeline inspection at field sites around Hyderabad using inspection instruments</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <p class="lead">Each project has its code, a notebook with outputs and a short report on GitHub.</p>
+
+  <article class="project">
+    <figure><img src="assets/img/p2.jpg" alt="Model comparison for the hydraulic health monitoring project" loading="lazy"></figure>
+    <div>
+      <div class="area">Machine learning for condition monitoring</div>
+      <h3>Hydraulic System Health Monitoring</h3>
+      <p>One 1D CNN checks five conditions of a hydraulic rig from raw sensor data, trained to keep working when a sensor fails.</p>
+      <div class="results">
+        <b>0.997 F1</b><span>valve check with a failed pressure sensor (classical models: 0.05&ndash;0.07)</span>
+        <b>0.80 vs 0.36</b><span>F1 under sensor noise, CNN vs classical</span>
+        <b>1.5 ms</b><span>per cycle, 362 KB TensorFlow Lite model</span>
+      </div>
+      <div class="stack">Python, TensorFlow/Keras, scikit-learn, Grad-CAM, TFLite</div>
+      <div class="links"><a href="https://github.com/wazeerkhan238/hydraulic-health-monitoring">View code</a><a href="https://github.com/wazeerkhan238/hydraulic-health-monitoring/blob/main/report/Hydraulic_Health_Monitoring_Report.pdf">Read report</a></div>
+    </div>
+  </article>
+
+  <article class="project flip">
+    <figure><img src="assets/img/p4.gif" alt="Animation of the robot arm digital twin" loading="lazy"></figure>
+    <div>
+      <div class="area">Robotics and control</div>
+      <h3>4-DOF Robot Arm Digital Twin</h3>
+      <p>Rigid-body simulation of a 4-DOF arm with RRT planning around obstacles, comparing PD, PID and computed-torque control.</p>
+      <div class="results">
+        <b>6.8 mm</b><span>final error with a 4&times; heavier payload under computed torque, vs 29.6 mm (PID) and 103 mm (PD)</span>
+        <b>36 runs</b><span>no collisions</span>
+      </div>
+      <div class="stack">Python, SciPy, RRT, computed-torque control, Streamlit</div>
+      <div class="links"><a href="https://github.com/wazeerkhan238/robot-arm-digital-twin">View code</a><a href="https://github.com/wazeerkhan238/robot-arm-digital-twin/blob/main/report/Robot_Arm_Digital_Twin_Report.pdf">Read report</a></div>
+    </div>
+  </article>
+
+  <article class="project">
+    <figure><img src="assets/img/p3.jpg" alt="Planned route and tracking for the autonomous navigation project" loading="lazy"></figure>
+    <div>
+      <div class="area">Autonomous vehicles</div>
+      <h3>Autonomous Navigation and Control</h3>
+      <p>A* planning, EKF localisation and Pure Pursuit / Stanley tracking for a car-like vehicle, tested with noise, a crossing obstacle and GPS loss.</p>
+      <div class="results">
+        <b>96%</b><span>success over 160 test runs, no collisions</span>
+        <b>13 s</b><span>GPS outage, and every run still reached the goal</span>
+      </div>
+      <div class="stack">Python, A*, EKF, Pure Pursuit, Stanley, CARLA client included</div>
+      <div class="links"><a href="https://github.com/wazeerkhan238/autonomous-navigation">View code</a><a href="https://github.com/wazeerkhan238/autonomous-navigation/blob/main/report/Autonomous_Navigation_Report.pdf">Read report</a></div>
+    </div>
+  </article>
+
+  <article class="project flip">
+    <figure><img src="assets/img/p1.jpg" alt="Controller comparison for the EV powertrain project" loading="lazy"></figure>
+    <div>
+      <div class="area">Vehicle modelling and control</div>
+      <h3>EV Powertrain and Energy Management</h3>
+      <p>Battery-EV model on the UDDS and WLTC cycles comparing PID, eco and MPC speed control, cross-checked in MATLAB.</p>
+      <div class="results">
+        <b>~95%</b><span>lower speed-tracking error with MPC</span>
+        <b>0.9%</b><span>energy saving vs eco at equal regenerative braking; regen share explained a 10&ndash;15% saving</span>
+        <b>0.001%</b><span>agreement between MATLAB and Python</span>
+      </div>
+      <div class="stack">Python, SciPy, MATLAB, MPC, EKF</div>
+      <div class="links"><a href="https://github.com/wazeerkhan238/ev-powertrain-energy-management">View code</a><a href="https://github.com/wazeerkhan238/ev-powertrain-energy-management/blob/main/report/EV_Powertrain_Report.pdf">Read report</a></div>
+    </div>
+  </article>
+</section>
+
+</div>
+
+<div class="fyp"><div class="wrap">
+<section id="fyp">
+  <h2>Final-year project: industrial articulated robotic arm</h2>
+  <div class="fyp-grid">
+    <div>
+      <p>Design and Development of Industrial Articulated Robotic Arm for Educational Training, built by a team of three and supervised by Prof. Dr. Saifullah Samo at Mehran University of Engineering and Technology.</p>
+      <ul>
+        <li>Six-joint arm designed in SolidWorks, Denavit&ndash;Hartenberg forward kinematics, PVC and metal frame with belt-pulley drives</li>
+        <li>Four NEMA 23 stepper motors with TB6600 drivers, MG995 servos for the wrist and gripper, Arduino Mega control panel with manual override and serial commands</li>
+        <li>&plusmn;270&deg; base rotation; mean positioning error 3.9% at the 270&deg; target over 5 trials</li>
+      </ul>
+      <div class="badge">Funded by an <b>NGIRI</b> grant (NGIRI-2024-25295) from Ignite, Government of Pakistan, for innovative student projects in future technologies and Industry 4.0</div>
+      <div class="links" style="margin-top:16px"><a href="assets/reports/Thesis_Excerpt_Robotic_Arm.pdf">Read thesis excerpt</a></div>
+    </div>
+    <div class="gallery">
+      <figure class="g-main cad"><img src="assets/img/fyp_cad_assembly.jpg" alt="SolidWorks assembly of the six-joint robotic arm" loading="lazy"><figcaption>SolidWorks assembly</figcaption></figure>
+      <figure class="g-tall"><img src="assets/img/fyp_control_panel.jpg" alt="Control panel with Arduino Mega, four TB6600 stepper drivers and the 24 V power supply" loading="lazy"><figcaption>Control panel as built</figcaption></figure>
+      <figure class="cad"><img src="assets/img/fyp_cad_base.jpg" alt="CAD model of the arm base and first joint" loading="lazy"><figcaption>Base and joint 1</figcaption></figure>
+      <figure class="cad"><img src="assets/img/fyp_cad_gripper.jpg" alt="CAD model of the servo gripper" loading="lazy"><figcaption>Gripper</figcaption></figure>
+    </div>
+  </div>
+</section>
+</div></div>
+
+<div class="wrap">
+<section id="courses" class="courses">
+  <h2>Courses and smaller projects</h2>
+
+  <article class="project flip course-proj">
+    <figure><img src="assets/img/fsm.gif" alt="e-puck robot in Webots driving between two boxes under the finite-state-machine controller" loading="lazy"></figure>
+    <div>
+      <div class="area">Basic Robotic Behaviors and Odometry, University of Colorado Boulder on Coursera</div>
+      <h3>Reactive navigation with a finite-state machine</h3>
+      <p>Controller in C for an e-puck robot in Webots, developed together with a classmate. Six states drive it to a box, turn it around, take it to a second box, turn right and follow the box side using only the infrared proximity sensors.</p>
+      <div class="results">
+        <b>8.93 s</b><span>full route, all six states in order</span>
+        <b>8 IR sensors</b><span>grouped into front, rear and left signals, one 0.12 threshold</span>
+        <b>32 ms</b><span>control step, every step logged to CSV</span>
+      </div>
+      <div class="stack">C, Webots, e-puck. Also in the course: line following with wheel odometry to track position and heading</div>
+      <div class="links"><a href="assets/reports/FSM_Webots_Report.pdf">Read report</a></div>
+    </div>
+  </article>
+
+  <div class="cols" style="margin-top:28px">
+    <div>
+      <h3>Certificates</h3>
+      <div class="certs">
+        <a class="cert" href="assets/certificates/Basic_Robotic_Behaviors_and_Odometry_Certificate.pdf">
+          <img src="assets/img/cert_Basic_Robotic_Behaviors_and_Odometry.jpg" alt="Coursera certificate: Basic Robotic Behaviors and Odometry" loading="lazy">
+          <span><b>Basic Robotic Behaviors and Odometry</b>University of Colorado Boulder</span>
+        </a>
+        <a class="cert" href="assets/certificates/Electric_Motor_Modeling_and_Control_Certificate.pdf">
+          <img src="assets/img/cert_Electric_Motor_Modeling_and_Control.jpg" alt="Coursera certificate: Electric Motor Modeling and Control" loading="lazy">
+          <span><b>Electric Motor Modeling and Control</b>MathWorks</span>
+        </a>
+      </div>
+    </div>
+    <div>
+      <h3>University semester projects</h3>
+      <ul style="margin-top:10px">
+        <li>Three-axis Cartesian pick-and-place robot (Arduino, steppers)</li>
+        <li>Smart obstacle-avoidance robotic car (ultrasonic and IR sensors)</li>
+        <li>Spot-welding machine</li>
+        <li>Thermoelectric cooler and dehumidifier (Peltier)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+</div>
+</main>
+
+<footer><div class="wrap">Wazeer Ahmed Khan</div></footer>
+
+</body>
+</html>
